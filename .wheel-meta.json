@@ -1,0 +1,22 @@
+{
+  "wheel_id": 1090,
+  "structure": "umbrella",
+  "slug": "westernsydneyhomeloanbroker-152",
+  "project": "mortgage-brokers-western-sydney-0ec6414779a25c507653dd561cd436b",
+  "parent_t1_ref": "westernsydneyhomeloanbroker-012",
+  "node_role": "buffer",
+  "money_target": "westernsydneyhomeloanbroker.com.au",
+  "primary_kw": "mortgage brokers western sydney",
+  "intended_url": "http://mortgage-brokers-western-sydney-0ec6414779a25c507653dd561cd436b.s3-website-ap-southeast-2.amazonaws.com/index.html",
+  "tier": "T2",
+  "writeback_nonce": "fd6e6235c5433719",
+  "links": [
+    {
+      "target_url": "https://cloudsites-hub.pages.dev/sites-01/mortgage-brokers-western-sydney-012/",
+      "anchor": "mortgage brokers western sydney explained",
+      "rel": "follow",
+      "target_type": "cloud",
+      "anchor_type": "partial"
+    }
+  ]
+}
